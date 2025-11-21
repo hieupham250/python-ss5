@@ -1,0 +1,1 @@
+Hôm nay tôi học về python cách đọc ghi file.
